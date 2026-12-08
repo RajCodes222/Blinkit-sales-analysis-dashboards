@@ -275,7 +275,7 @@ This project strengthened my analytical thinking and helped me understand how da
 
 ## Dashboard Preview
 
-![Blinkit Sales Analysis Dashboard](Screenshots/blinkit_sales_dashboard.webp)
+![Blinkit Sales Analysis Dashboard](blinkit_sales_dashboards.png)
 
 ---
 
